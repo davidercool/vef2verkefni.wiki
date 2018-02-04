@@ -4,9 +4,9 @@
 Nginx: Nginx kom út árið 2004, og var hannað með öll vandamál Apache í huga. Nginx er mjög efficient og einfalt kerfi, sem er líka mjög sterkt fyrir risa vefi, og gerir það mjög létt að vinna með misstóra vefi.
 Aðal munurinn á Apache og Nginx er að Nginx er betri í að höndla vefi sem eru mjög stórir og fá endalausa traffík, á meðan Apache er meira reliable, flexible, og léttari að læra þar sem það er meira documentation og support fyrir það. 
 
-#3 APPLICATION AND SERVER IS FUN YES
+#3
 
-#4 UBUNTU AND WEB CLIENT HAVE VERY FUN COMMUNICATE AND VERY HAPPY MARRIED SERVER
+#4 
 
 #5 Pip er package management kerfi fyrir python sem gerir þér kleift að ná í python modules og packages mjög léttilega.
 
