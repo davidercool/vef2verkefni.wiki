@@ -18,4 +18,4 @@ Aðal munurinn á Apache og Nginx er að Nginx er betri í að höndla vefi sem 
 
 #9 IPV6 er nýjasta tegundin af IP. Munurinn á IPV4 og IPV6 er að IPV6 er með 128 bita addressur á meðan IPV4 er bara með 32 bita addressur. IPV4 er bara með 4.3 billion mögulegar addressur, og það mun fljótlega ekki vera nóg af addressum, aðallega vegna the internet of things.
 
-#10 link: http://188.166.121.247:5000/
+#10 link: http://174.138.2.116/
