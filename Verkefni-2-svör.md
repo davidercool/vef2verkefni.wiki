@@ -3,6 +3,7 @@ MVC (Model-View-Controller) er mjög þæginleg leið til að setja upp kerfi/st
 
 # 2
 ajax er eitthvað dót
- HTML5 Websockets eru líka dót
+
+HTML5 Websockets eru líka dót
 
 # 3
