@@ -1,1 +1,1 @@
-placeholder
+ORM (Object-relational mapping) er aðferð í object-oriented forritunar málum til að búa til virtual local database. 
