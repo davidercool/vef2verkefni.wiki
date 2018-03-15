@@ -1,1 +1,1 @@
-ORM (Object-relational mapping) er aðferð í object-oriented forritunar málum til að búa til virtual local database. 
+ORM (Object-relational mapping) er aðferð í object-oriented forritunar málum til að búa til virtual local database. Þessi aðferð gerir manni kleyft að geta sett up lightweight gagnasafn mjög einfaldlega.
