@@ -45,11 +45,17 @@ XML:
 #3
 
 physical: bein tenging á milli véla sem sendir raw bits
+
 data link: data frames sem eru sent í gegnum physical layer
+
 network: packets eru sent á milli véla í multi-node networki og networkið er með traffic control og routing og fleira
+
 transport: gögn eru sent á milli véla í networki með segmentation, acknowledgement og multiplexing
+
 session: tvær vélar geta sett upp session þar sem hægt er að senda gögn á milli vélanna tveggja
+
 presentation: gögn eru höndluð á mismunandi hætti, til dæmis compression og encryption/decryption
+
 application: APIs, resource sharing, remote file access
 
 #4
