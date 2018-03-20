@@ -1,0 +1,66 @@
+#1
+
+Vefþjónusta er einhverskonar þjónusta sem ein vél getur sent annari í gegnum internetið. API er leið fyrir einhverja vél að nota þjónustuna án þess að þurfa að gera það í gegnum aðilann sem gefur þjónustuna.
+
+#2
+
+JSON:
+
+{
+
+  "pizza": [
+    "crust": "Original",
+    "toppings": {
+      "Cheese",
+      "Pepperoni",
+      "Garlic"
+    }
+    "status": "Cooking"
+    "customer": {
+      "name": "David",
+      "phone": 5812345
+    }
+  ]
+}
+
+XML:
+
+<order>
+
+  <pizza>
+    <crust>Original</crust>
+    <toppings>
+      <topping>cheese</topping>
+      <topping>pepperoni</topping>
+      <topping>garlic</topping>
+    </toppings>
+    <status>Cooking</status>
+    <customer>
+      <name>David</name>
+      <phone>5812345</phone>
+    </customer>
+  </pizza>
+</order>
+
+#3
+
+physical: bein tenging á milli véla sem sendir raw bits
+data link: data frames sem eru sent í gegnum physical layer
+network: packets eru sent á milli véla í multi-node networki og networkið er með traffic control og routing og fleira
+transport: gögn eru sent á milli véla í networki með segmentation, acknowledgement og multiplexing
+session: tvær vélar geta sett upp session þar sem hægt er að senda gögn á milli vélanna tveggja
+presentation: gögn eru höndluð á mismunandi hætti, til dæmis compression og encryption/decryption
+application: APIs, resource sharing, remote file access
+
+#4
+
+restful API er API sem notar http requests til að gera hluti. restful API er stateless sem þýðir að þú munnt ekki þurfa að höndla eða vinna með nein gögn. 
+
+#5
+
+þegar þú gerir eitthvað einhverstaðar er líklegt að þú sért í tölvu að send request á einhverja aðra vél. Sú vél mun fá einhver gögn, vinna úr þeim og senda response sem þú færð svo. (ég veit ekki hvort ég skildi spurninguna rétt)
+
+
+#6
+
+OAuth er kerfi sem er notað til að gefa fólki aðgang að gögnum sem þeir eru með. Til dæmis ef þú ert freelance villain og villt taka yfir heiminn, getur þú fengið öll gögn um alla facebook users með því að fá OAuth lykil frá þeim. Áður en þú veist af því ertu þú með allar upplýsingar um alla og ert orðinn konungur alheimsins
